@@ -2,8 +2,8 @@
 
 import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
-import githubPath from '@/assets/icons/github-dark.svg';
-import linkedinPath from '@/assets/icons/linkedin.svg';
+const githubPath = '/assets/icons/github-dark.svg';
+const linkedinPath = '/assets/icons/linkedin.svg';
 
 const Taskbar = ({ windows = [], activeWindow, onAppClick }) => {
     const [time, setTime] = useState('');
