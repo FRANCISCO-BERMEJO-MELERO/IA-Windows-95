@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --w95-bg-color: #008080; /* Teal desktop background */
+  --w95-grey: #c0c0c0;   /* Classic Win95 grey */
+  --w95-white: #ffffff;
+  --w95-dark-grey: #808080;
+  --w95-black: #000000;
+  --w95-blue: #000080;    /* Title bar blue */
+}
+
+body {
+  background-color: var(--w95-bg-color);
+  color: var(--w95-black);
+  font-family: 'MS Sans Serif', 'Arial', sans-serif;
+  overflow: hidden; /* Desktop shouldn't scroll */
+}
+
+@layer utilities {
+  .w95-outset {
+    border-top: 2px solid var(--w95-white);
+    border-left: 2px solid var(--w95-white);
+    border-bottom: 2px solid var(--w95-dark-grey);
+    border-right: 2px solid var(--w95-dark-grey);
+  }
+
+  .w95-inset {
+    border-top: 2px solid var(--w95-dark-grey);
+    border-left: 2px solid var(--w95-dark-grey);
+    border-bottom: 2px solid var(--w95-white);
+    border-right: 2px solid var(--w95-white);
+  }
+
+  .w95-window-border {
+    border-top: 1px solid var(--w95-white);
+    border-left: 1px solid var(--w95-white);
+    border-bottom: 1px solid var(--w95-black);
+    border-right: 1px solid var(--w95-black);
+    box-shadow: 1px 1px 0 0 var(--w95-dark-grey) inset, 
+                -1px -1px 0 0 var(--w95-white) inset;
+  }
+}
